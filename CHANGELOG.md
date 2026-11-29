@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.6.5](https://github.com/r00tat/hassio_blaulichtsms/compare/0.6.4...0.6.5) (2026-11-29)
+
+
+### Bug Fixes
+
+* **deps:** bump home-assistant/actions/hassfest ([684abfe](https://github.com/r00tat/hassio_blaulichtsms/commit/684abfe6b24fede094ed8a724186d4457a21231a))
+* **deps:** bump home-assistant/actions/hassfest from 86d4564712fa02543c808e3a693dd04f9d3f8361 to 9e9565e68f5a70d874202871f4c4064d23814235 in the dependencies group ([8a49752](https://github.com/r00tat/hassio_blaulichtsms/commit/8a497529fad163747622c202ba7d004a7c8d8650))
+* **deps:** update ruff requirement ([925a10d](https://github.com/r00tat/hassio_blaulichtsms/commit/925a10dd17c25784fc0edbfedee7dbe01a215c57))
+* **deps:** update ruff requirement from ~=0.17.5 to ~=0.17.6 in the dependencies group ([941ff11](https://github.com/r00tat/hassio_blaulichtsms/commit/941ff11e8882ebebaa5b402294be3d22c08be157))
+
 ## [0.6.4](https://github.com/r00tat/hassio_blaulichtsms/compare/0.6.3...0.6.4) (2026-11-20)
 
 
